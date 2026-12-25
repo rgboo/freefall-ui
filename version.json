@@ -1,0 +1,7 @@
+{
+  "name": "Freefall UI",
+  "version": "v3.4.0",
+  "platform": "Windows Setup",
+  "asset": "FreefallUI-Setup.exe",
+  "sha256": "b6cdc964af23d015ef3ef67194cee44c4143af5264dd7ce2011257c1d3ef385e"
+}
